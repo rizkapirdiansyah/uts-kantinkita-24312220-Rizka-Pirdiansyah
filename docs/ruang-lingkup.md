@@ -14,3 +14,6 @@
 
 ## Batasan
 Pengembangan rilis pertama berfokus pada alur operasional utama kantin dan dokumentasi proyek.
+
+## Alasan Pengecualian Fitur
+Layanan pesan-antar tidak dimasukkan pada rilis pertama karena KantinKita memprioritaskan alur pemesanan dan pengambilan langsung di area kantin. Pembatasan ini menjaga fokus pengembangan dan menghindari kebutuhan operasional tambahan seperti kurir, penentuan area layanan, serta perhitungan ongkos kirim.
